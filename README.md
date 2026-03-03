@@ -1,4 +1,4 @@
-# 16 Ways to Gallop
+# Leg-Length Scaling in Galloping Quadrupedal Robots
 ## Video
 
 https://github.com/user-attachments/assets/c7cc91f6-f462-435f-8883-56c00a1592f9
